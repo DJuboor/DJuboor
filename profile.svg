@@ -129,7 +129,7 @@
 <text class="dots" x="391.7" y="479" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs">. </text>
 <text class="key" x="407.4" y="479" xml:space="preserve" textLength="62.8" lengthAdjust="spacingAndGlyphs">Commits:</text>
 <text class="dots" x="470.2" y="479" xml:space="preserve" textLength="164.8" lengthAdjust="spacingAndGlyphs"> ................... </text>
-<text class="val" x="635.0" y="479" xml:space="preserve" textLength="47.1" lengthAdjust="spacingAndGlyphs">17,857</text>
+<text class="val" x="635.0" y="479" xml:space="preserve" textLength="47.1" lengthAdjust="spacingAndGlyphs">18,084</text>
 <text class="dots" x="682.1" y="479" xml:space="preserve" textLength="23.5" lengthAdjust="spacingAndGlyphs"> | </text>
 <text class="key" x="705.7" y="479" xml:space="preserve" textLength="78.5" lengthAdjust="spacingAndGlyphs">Followers:</text>
 <text class="dots" x="784.2" y="479" xml:space="preserve" textLength="86.3" lengthAdjust="spacingAndGlyphs"> ......... </text>
@@ -137,11 +137,11 @@
 <text class="dots" x="391.7" y="498" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs">. </text>
 <text class="key" x="407.4" y="498" xml:space="preserve" textLength="86.3" lengthAdjust="spacingAndGlyphs">GitHub LOC:</text>
 <text class="dots" x="493.8" y="498" xml:space="preserve" textLength="141.3" lengthAdjust="spacingAndGlyphs"> ................ </text>
-<text class="val" x="635.0" y="498" xml:space="preserve" textLength="86.3" lengthAdjust="spacingAndGlyphs">11,409,366 </text>
+<text class="val" x="635.0" y="498" xml:space="preserve" textLength="86.3" lengthAdjust="spacingAndGlyphs">11,435,223 </text>
 <text class="dots" x="721.4" y="498" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs">( </text>
-<text class="good" x="737.1" y="498" xml:space="preserve" textLength="54.9" lengthAdjust="spacingAndGlyphs">+17.65M</text>
+<text class="good" x="737.1" y="498" xml:space="preserve" textLength="54.9" lengthAdjust="spacingAndGlyphs">+17.84M</text>
 <text class="dots" x="792.1" y="498" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs">, </text>
-<text class="bad" x="807.8" y="498" xml:space="preserve" textLength="47.1" lengthAdjust="spacingAndGlyphs">-6.24M</text>
+<text class="bad" x="807.8" y="498" xml:space="preserve" textLength="47.1" lengthAdjust="spacingAndGlyphs">-6.41M</text>
 <text class="dots" x="854.9" y="498" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs"> )</text>
 <text class="dots" x="391.7" y="536" xml:space="preserve" textLength="15.7" lengthAdjust="spacingAndGlyphs">. </text>
 <text class="key" x="407.4" y="536" xml:space="preserve" textLength="54.9" lengthAdjust="spacingAndGlyphs">Status:</text>
