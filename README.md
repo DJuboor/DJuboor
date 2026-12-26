@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="profile.svg" alt="davidj — ML engineer at Walt Disney Imagineering" width="906">
+  <img src="profile.svg" alt="davidj — ML engineer building AI agents" width="906">
 </p>

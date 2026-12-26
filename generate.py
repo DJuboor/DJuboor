@@ -233,11 +233,11 @@ def build_lines(stats: dict, adds: int, dels: int) -> list[list[Seg]]:
     year_pct = today.timetuple().tm_yday * 100 // 365
     bar = ("█" * (year_pct // 8)).ljust(12, "░")
     return [
-        rule("davidj@imagineering"),
+        rule("davidj@homelab"),
         [],
         kv("OS", "macOS / Ubuntu (aarch64)"),
         kv("Uptime", f"{years} years, {months} months, {days} days"),
-        kv("Host", "Princ. MLE @ Imagineering"),
+        kv("Host", "ML engineer building AI agents"),
         kv("Kernel", "ChemE → Applied ML"),
         kv("IDE", "Sublime, Vim"),
         [],
